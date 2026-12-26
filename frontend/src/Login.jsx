@@ -50,13 +50,15 @@ function Login() {
 
             setLoading(true);
 
-            const response = await axios.post(
-                `${import.meta.env.VITE_API_URL}/api/login`,
-                {
-                    email,
-                    password
-                }
-            );
+           const API_URL = import.meta.env.VITE_API_URL || "";
+
+const response = await axios.post(
+    `${API_URL}/api/login`,
+    {
+        email,
+        password
+    }
+);
 
             setSuccess(response.data.message);
 
