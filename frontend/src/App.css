@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #101828, #253858);
+    padding: 20px;
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.login-card h1 {
+    font-size: 30px;
+    color: #172554;
+    text-align: center;
+}
+
+.login-card h1 span {
+    color: #6366f1;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin: 12px 0 30px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.login-card input {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #6366f1;
+}
+
+.login-card button,
+.dashboard button {
+    padding: 14px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.login-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error {
+    color: #dc2626;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.success {
+    color: #16a34a;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.dashboard {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.dashboard h1 {
+    color: #172554;
+}
+
+.dashboard p {
+    color: #64748b;
+}
+
+.dashboard button {
+    min-width: 130px;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .login-card h1 {
+        font-size: 26px;
+    }
+}
+
